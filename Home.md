@@ -4,12 +4,10 @@
 
 1. [Introdução](#introdução)
 2. [Pré-requisitos](#pré-requisitos)
-3. [Instalação do Jenkins](#instalação-do-jenkins)
-4. [Instalação do Plugin do Prometheus](#instalação-do-plugin-do-prometheus)
-5. [Configuração do Plugin](#configuração-do-plugin)
-6. [Verificando as Métricas no Prometheus](#verificando-as-métricas-no-prometheus)
-7. [Configuração do Grafana para Visualização](#configuração-do-grafana-para-visualização)
-8. [Conclusão](#conclusão)
+3. [Instalação do Plugin do Prometheus](#instalação-do-plugin-do-prometheus)
+4. [Verificando as Métricas no Prometheus](#verificando-as-métricas-no-prometheus)
+5. [Configuração do Grafana para Visualização](#configuração-do-grafana-para-visualização)
+6. [Conclusão](#conclusão)
 
 ## Introdução
 
@@ -39,3 +37,17 @@ Neste guia, você aprenderá a configurar o plugin do Prometheus no Jenkins para
 4. Aguarde a instalação e verifique se o plugin foi instalado corretamente na aba "Installed plugins".
 ![step1](./assets/config-plugin-prometheus-step5.gif)
 
+## Verificando as Métricas no Prometheus
+
+1. Abra o Prometheus no navegador: `http://localhost:9090`.
+2. No campo "status > targets", é possível ver os endpoints de sistemas, serviços ou dispositivos que o Prometheus monitora e coleta métricas.:
+
+![targets](./assets/Prometheus-targets.png)
+
+
+3. No campo "Graph" pesquise por:
+   ```
+   {__name__=~"jenkins_.*"}
+   ```
+4. Clique em **"Execute"** para visualizar as métricas coletadas do Jenkins.
+![targets](./assets/Prometheus-graph.png)
