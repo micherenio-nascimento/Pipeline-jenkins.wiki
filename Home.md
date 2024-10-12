@@ -51,3 +51,21 @@ Neste guia, você aprenderá a configurar o plugin do Prometheus no Jenkins para
    ```
 4. Clique em **"Execute"** para visualizar as métricas coletadas do Jenkins.
 ![targets](./assets/Prometheus-graph.png)
+
+## Configuração do Grafana para Visualização
+
+1. Acesse o Grafana em `http://localhost:3000` (credenciais padrão: `admin` / `admin`).
+2. Vá para **"Connections" > "Data Sources"** e clique em **"Add Data Source"**.
+![configuraçao grafana](./assets/grafana-step1.gif)
+3. Escolha **"Prometheus"** como fonte de dados.
+![configuraçao grafana](./assets/grafana-step2.gif)
+4. Configure a URL para `http://prometheus:9090`.
+![configuraçao grafana](./assets/grafana-step3.gif)
+5. No final da página Salve e teste a conexão.
+![configuraçao grafana](./assets/grafana-step4.gif)
+6. Importe um painel de gráficos com as métricas do Jenkins.
+![configuraçao grafana](./assets/grafana-step5.gif)
+Recomendo: Jenkins performance and health overview for jenkinsci/prometheus-plugin (ID: 9524)
+![configuraçao grafana](./assets/grafana-step6.gif)
+7. Visualizar na aba **"Dashboards"**
+![configuraçao grafana](./assets/grafana-step7.gif)
