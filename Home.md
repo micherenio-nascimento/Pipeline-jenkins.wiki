@@ -69,3 +69,7 @@ Recomendo: Jenkins performance and health overview for jenkinsci/prometheus-plug
 ![configuraçao grafana](./assets/grafana-step6.gif)
 7. Visualizar na aba **"Dashboards"**
 ![configuraçao grafana](./assets/grafana-step7.gif)
+
+## Conclusão
+
+Após seguir este guia, você terá configurado o plugin do Prometheus no Jenkins e poderá monitorar a performance do Jenkins por meio do Grafana. Essa configuração permitirá uma melhor visibilidade das métricas do Jenkins e ajudará a identificar possíveis problemas.
